@@ -1,0 +1,17 @@
+{
+  "version": "1.62.12",
+  "assets": {
+    "x86_64-linux": {
+      "url": "https://github.com/danielbodart/tidewaiter/releases/download/v1.62.12/tidewaiter-linux-x64",
+      "hash": "sha256-g6QVxMpu8Hb8mnbURcLTtEGzNya9Swdlb+tQNh2nWA0="
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/danielbodart/tidewaiter/releases/download/v1.62.12/tidewaiter-linux-arm64",
+      "hash": "sha256-I4PSvkfmjLXGGUWx2lq+s7P15jJsPCUUUIyeEOPQP8E="
+    },
+    "armv7l-linux": {
+      "url": "https://github.com/danielbodart/tidewaiter/releases/download/v1.62.12/tidewaiter-linux-armv7",
+      "hash": "sha256-vVHyw7jy7V/PzQqH4vYRn58nMpHdv7TuSbf8Zjl1sMI="
+    }
+  }
+}
